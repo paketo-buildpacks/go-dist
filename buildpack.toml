@@ -20,38 +20,6 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:ccfe7ae822d2c2f41f4fe7c956199967a4dac22d0ee0d2b2bfdb440aab3b20c5"
-    cpe = "cpe:2.3:a:golang:go:1.26.10:*:*:*:*:*:*:*"
-    id = "go"
-    licenses = ["BSD-3-Clause"]
-    name = "Go"
-    os = "linux"
-    purl = "pkg:generic/go@go1.26.10?checksum=ccfe7ae822d2c2f41f4fe7c956199967a4dac22d0ee0d2b2bfdb440aab3b20c5&download_url=https://go.dev/dl/go1.26.10.linux-amd64.tar.gz"
-    source = "https://go.dev/dl/go1.26.10.src.tar.gz"
-    source-checksum = "sha256:fd63e883ba2f2bfca93c1646b31ebef63e2b1e4d2b317c9789d976a68d81f36f"
-    stacks = ["*"]
-    strip-components = 1
-    uri = "https://go.dev/dl/go1.26.10.linux-amd64.tar.gz"
-    version = "1.26.10"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:3f4227ce7b206a513e794f1393adb473a07b46e94d18bd15d1c684bbb7319797"
-    cpe = "cpe:2.3:a:golang:go:1.26.10:*:*:*:*:*:*:*"
-    id = "go"
-    licenses = ["BSD-3-Clause"]
-    name = "Go"
-    os = "linux"
-    purl = "pkg:generic/go@go1.26.10?checksum=3f4227ce7b206a513e794f1393adb473a07b46e94d18bd15d1c684bbb7319797&download_url=https://go.dev/dl/go1.26.10.linux-arm64.tar.gz"
-    source = "https://go.dev/dl/go1.26.10.src.tar.gz"
-    source-checksum = "sha256:fd63e883ba2f2bfca93c1646b31ebef63e2b1e4d2b317c9789d976a68d81f36f"
-    stacks = ["*"]
-    strip-components = 1
-    uri = "https://go.dev/dl/go1.26.10.linux-arm64.tar.gz"
-    version = "1.26.10"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:9849f4e04ee35303714e34fbc3ac8ab44ea3e448a95aa182f91e3b9b79c710ec"
     cpe = "cpe:2.3:a:golang:go:1.26.11:*:*:*:*:*:*:*"
     id = "go"
@@ -84,35 +52,35 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:65efbc80fdc1fa2cd2631cad5b481777a68e8725f34e89f50fc6ac714e379b40"
-    cpe = "cpe:2.3:a:golang:go:1.27.3:*:*:*:*:*:*:*"
+    checksum = "sha256:625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f"
+    cpe = "cpe:2.3:a:golang:go:1.26.12:*:*:*:*:*:*:*"
     id = "go"
     licenses = ["BSD-3-Clause"]
     name = "Go"
     os = "linux"
-    purl = "pkg:generic/go@go1.27.3?checksum=65efbc80fdc1fa2cd2631cad5b481777a68e8725f34e89f50fc6ac714e379b40&download_url=https://go.dev/dl/go1.27.3.linux-amd64.tar.gz"
-    source = "https://go.dev/dl/go1.27.3.src.tar.gz"
-    source-checksum = "sha256:6e7749035cf360f06b2575d162ea79df9fda8ef671889e5c375f8e50777f26bb"
+    purl = "pkg:generic/go@go1.26.12?checksum=625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f&download_url=https://go.dev/dl/go1.26.12.linux-amd64.tar.gz"
+    source = "https://go.dev/dl/go1.26.12.src.tar.gz"
+    source-checksum = "sha256:7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01"
     stacks = ["*"]
     strip-components = 1
-    uri = "https://go.dev/dl/go1.27.3.linux-amd64.tar.gz"
-    version = "1.27.3"
+    uri = "https://go.dev/dl/go1.26.12.linux-amd64.tar.gz"
+    version = "1.26.12"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:a06e99309dbcbdca1a8ccd2282c3ee146e55930886e26b4f1193269587165f49"
-    cpe = "cpe:2.3:a:golang:go:1.27.3:*:*:*:*:*:*:*"
+    checksum = "sha256:f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428"
+    cpe = "cpe:2.3:a:golang:go:1.26.12:*:*:*:*:*:*:*"
     id = "go"
     licenses = ["BSD-3-Clause"]
     name = "Go"
     os = "linux"
-    purl = "pkg:generic/go@go1.27.3?checksum=a06e99309dbcbdca1a8ccd2282c3ee146e55930886e26b4f1193269587165f49&download_url=https://go.dev/dl/go1.27.3.linux-arm64.tar.gz"
-    source = "https://go.dev/dl/go1.27.3.src.tar.gz"
-    source-checksum = "sha256:6e7749035cf360f06b2575d162ea79df9fda8ef671889e5c375f8e50777f26bb"
+    purl = "pkg:generic/go@go1.26.12?checksum=f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428&download_url=https://go.dev/dl/go1.26.12.linux-arm64.tar.gz"
+    source = "https://go.dev/dl/go1.26.12.src.tar.gz"
+    source-checksum = "sha256:7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01"
     stacks = ["*"]
     strip-components = 1
-    uri = "https://go.dev/dl/go1.27.3.linux-arm64.tar.gz"
-    version = "1.27.3"
+    uri = "https://go.dev/dl/go1.26.12.linux-arm64.tar.gz"
+    version = "1.26.12"
 
   [[metadata.dependencies]]
     arch = "amd64"
@@ -145,6 +113,38 @@ api = "0.7"
     strip-components = 1
     uri = "https://go.dev/dl/go1.27.4.linux-arm64.tar.gz"
     version = "1.27.4"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91"
+    cpe = "cpe:2.3:a:golang:go:1.27.5:*:*:*:*:*:*:*"
+    id = "go"
+    licenses = ["BSD-3-Clause"]
+    name = "Go"
+    os = "linux"
+    purl = "pkg:generic/go@go1.27.5?checksum=174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91&download_url=https://go.dev/dl/go1.27.5.linux-amd64.tar.gz"
+    source = "https://go.dev/dl/go1.27.5.src.tar.gz"
+    source-checksum = "sha256:72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779"
+    stacks = ["*"]
+    strip-components = 1
+    uri = "https://go.dev/dl/go1.27.5.linux-amd64.tar.gz"
+    version = "1.27.5"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb"
+    cpe = "cpe:2.3:a:golang:go:1.27.5:*:*:*:*:*:*:*"
+    id = "go"
+    licenses = ["BSD-3-Clause"]
+    name = "Go"
+    os = "linux"
+    purl = "pkg:generic/go@go1.27.5?checksum=6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb&download_url=https://go.dev/dl/go1.27.5.linux-arm64.tar.gz"
+    source = "https://go.dev/dl/go1.27.5.src.tar.gz"
+    source-checksum = "sha256:72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779"
+    stacks = ["*"]
+    strip-components = 1
+    uri = "https://go.dev/dl/go1.27.5.linux-arm64.tar.gz"
+    version = "1.27.5"
 
   [[metadata.dependency-constraints]]
     constraint = "1.26.*"
