@@ -6,7 +6,7 @@ require (
 	github.com/Masterminds/semver v1.5.0
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/go-enry/go-license-detector/v4 v4.3.1
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/gomega v1.46.0
 	github.com/package-url/packageurl-go v0.1.7
 	github.com/paketo-buildpacks/libdependency v0.2.2
 	github.com/paketo-buildpacks/occam v0.31.4
@@ -41,7 +41,7 @@ require (
 	github.com/gabriel-vasile/mimetype v1.4.16 // indirect
 	github.com/go-git/gcfg v1.5.1-0.20230307220236-3a3c6141e376 // indirect
 	github.com/go-git/go-billy/v5 v5.9.2 // indirect
-	github.com/go-git/go-git/v5 v5.19.4 // indirect
+	github.com/go-git/go-git/v5 v5.19.5 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-ole/go-ole v1.3.0 // indirect
