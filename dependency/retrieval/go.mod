@@ -6,7 +6,7 @@ require (
 	github.com/Masterminds/semver v1.5.0
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/go-enry/go-license-detector/v4 v4.3.1
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.1
 	github.com/package-url/packageurl-go v0.1.7
 	github.com/paketo-buildpacks/libdependency v0.2.2
 	github.com/paketo-buildpacks/occam v0.31.4
@@ -65,7 +65,7 @@ require (
 	github.com/moby/sys/user v0.5.1 // indirect
 	github.com/moby/sys/userns v0.2.1 // indirect
 	github.com/moby/term v0.5.2 // indirect
-	github.com/montanaflynn/stats v0.15.0 // indirect
+	github.com/montanaflynn/stats v0.16.1 // indirect
 	github.com/oklog/ulid v1.3.1 // indirect
 	github.com/oklog/ulid/v2 v2.1.2 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
