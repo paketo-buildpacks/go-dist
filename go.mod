@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/Masterminds/semver/v3 v3.5.0
-	github.com/onsi/gomega v1.47.1
+	github.com/onsi/gomega v1.47.2
 	github.com/paketo-buildpacks/occam v0.31.4
 	github.com/paketo-buildpacks/packit/v2 v2.26.0
 	github.com/sclevine/spec v1.4.0
@@ -77,7 +77,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sts v1.57.2 // indirect
-	github.com/aws/smithy-go v1.31.2 // indirect
+	github.com/aws/smithy-go v1.32.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/bgentry/go-netrc v0.0.0-20140422174119-9fd32a8b3d3d // indirect
 	github.com/bitnami/go-version v0.0.0-20250131085805-b1f57a8634ef // indirect
@@ -330,7 +330,7 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 	howett.net/plist v1.0.1 // indirect
-	modernc.org/libc v1.83.3 // indirect
+	modernc.org/libc v1.83.4 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 	modernc.org/sqlite v1.64.0 // indirect
